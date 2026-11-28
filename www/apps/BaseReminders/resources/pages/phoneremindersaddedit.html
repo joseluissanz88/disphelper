@@ -1,0 +1,26 @@
+<div id="usersreminders">
+
+    <form id="frmaddeditphonereminder">
+        <div class="form-group">
+            <label for="txtreminder">[1]</label>
+            <textarea class="form-control" id="txtreminder" aria-describedby="txtreminder" placeholder="[1]" cols="20" rows="5">
+            </textarea>
+        </div>
+        <div class="form-group">
+            <label for="slcenclosure">[2]</label>
+            <select class="form-control" id="slcenclosure">
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="slcuserphone">[3]</label>
+            <select class="form-control" id="slcphone">
+            </select>
+        </div>
+        <div class="form-group">
+            <button id="btnaddedit" type="button" class="btn btn-info" onclick="BaseReminders._getInstance()._addeditreminder()">[4]</button>
+            <button id="btnclose" type="button" class="btn btn-light" onclick="BaseReminders._getInstance()._showmainpage();">[5]</button>
+        </div>
+    </form>
+
+
+</div>

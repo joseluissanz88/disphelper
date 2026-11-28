@@ -1,0 +1,92 @@
+<div id="myaccount">
+
+
+    <form id="frmeditmyaccount">
+
+        <div class="form-group">
+            <label for="txtemail">[1]</label>
+            <input type="email" class="form-control" id="txtemail" aria-describedby="txtemail" placeholder="[1]" readonly="readonly" maxlength="55">
+        </div>
+
+        <div class="form-group">
+            <label for="txtpassword">[2]</label>
+            <input type="password" class="form-control" id="txtpassword" aria-describedby="txtpassword" placeholder="[2]" maxlength="12">
+        </div>
+
+        <div class="form-group">
+            <label for="txtname">[3]</label>
+            <input type="text" class="form-control" id="txtname" aria-describedby="txtname" placeholder="[3]" maxlength="55">
+        </div>
+
+        <div class="form-group" id="lyrlastname">
+            <label for="txtlastname">[4]</label>
+            <input type="text" class="form-control" id="txtlastname" aria-describedby="txtlastname" placeholder="[4]" maxlength="55">
+        </div>
+
+        <div  id="lyrpublichealtinfoimage">
+            <div class="form-group">
+                <label for="txtpublichealtinfo">[5]</label>
+                <textarea class="form-control" id="txtpublichealtinfo" aria-describedby="txtpublichealtinfo" placeholder="[5]" cols="20" rows="5" maxlength="500"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="txtimage">[6]</label>
+                <input type="file" class="form-control" id="txtimage" aria-describedby="txtimage" placeholder="[6]" accept=".jpg,.jpeg">
+                <canvas id="cnvusuario" class="d-none"></canvas>
+                <img src="" id="imgusuario" alt="" class="img-fluid">
+            </div>
+        </div>
+
+
+        <div class="form-group" id="lyraddressphones">
+            <div class="form-group">
+                <label for="txtphone">[7]</label>
+                <input type="number" class="form-control" id="txtphone" aria-describedby="txtphone" placeholder="[7]"  maxlength="15">
+            </div>
+
+            <div class="form-group">
+                <label for="txtdescriptionphone">[8]</label>
+                <input type="text" class="form-control" id="txtdescriptionphone" aria-describedby="txtdescriptionphone" placeholder="[8]" maxlength="128">
+            </div>
+            <div  id="lyraddress">
+                <div class="form-group">
+                    <label for="txtaddress">[9]</label>
+                    <input type="text" class="form-control" id="txtaddress" aria-describedby="txtaddress" placeholder="[9]" maxlength="128">
+                </div>
+
+                <div class="form-group">
+                    <label for="txtcountry">[10]</label>
+                    <input type="text" class="form-control" id="txtcountry" aria-describedby="txtcountry" placeholder="[10]" maxlength="55">
+                </div>
+                <div class="form-group">
+                    <label for="txtcity">[11]</label>
+                    <input type="text" class="form-control" id="txtcity" aria-describedby="txtcity" placeholder="[11]" maxlength="55">
+                </div>
+
+                <div class="form-group">
+                    <label for="txtstate">[12]</label>
+                    <input type="text" class="form-control" id="txtstate" aria-describedby="txtstate" placeholder="[12]" maxlength="55">
+                </div>
+
+                <div class="form-group">
+                    <label for="txtpostalcode">[13]</label>
+                    <input type="text" class="form-control" id="txtpostalcode" aria-describedby="txtpostalcode" placeholder="[13]" maxlength="55">
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group" id="lyrenclouretype">
+            <label for="slceclosuretype">[14]</label>
+            <select class="form-control" id="slcenclosuretype">
+            </select>
+        </div>
+
+        <div class="form-group">
+            <button id="btnaddedit" type="button" class="btn btn-info">[15]</button>
+            <button id="btnclose" type="button" class="btn btn-light">[16]</button>
+        </div>
+    </form>
+
+
+
+</div>
+

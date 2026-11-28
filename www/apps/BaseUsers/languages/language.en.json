@@ -1,0 +1,48 @@
+{
+    "appname": "Users",
+    "accounts": "Accounts",
+    "addaccount": "Add account",
+    "editaccount": "Edit account",
+    "deleteaccount": "Delete account",
+    "email": "E-mail",
+    "password": "Password",
+    "roles": "Roles",
+    "name": "Name",
+    "lastname": "Last Name",
+    "publichealtinfo": "Piblic haelth info",
+    "image": "Image",
+    "phone": "Phone",
+    "descriptionphone": "Description Phone",
+    "address": "Address",
+    "country": "Country",
+    "city": "City",
+    "state": "State",
+    "postcode": "Postal code",
+    "enclosuretype": "Enclosure type",
+    "save": "Save",
+    "cancel": "Cancel",
+    "errorloadingdata": "Error loading data",
+    "emailnovalid": "Email no valid",
+    "passwordnovalid": "Password no valid",
+    "namenovalid": "Name no valid",
+    "lastnamenovalid": "Last name  no valid",
+    "phonenovalid": "Phone no valid",
+    "descriptionphonenovalid": "Phone descriptio no valid",
+    "addressnovalid": "Address no valid",
+    "citynovalid": "City no valid",
+    "statenovalid": "State no valid",
+    "postalcodenovalid": "Postal code no valid",
+    "acountadded": "Cuenta Añadida",
+    "accountdataupdate": "Account data update",
+    "erroraddingacount": "Error  adding account",
+    "errorupdatingacountdata": "Error updating account data",
+    "admincannotbedelete":"Admin can not be delete",
+    "tutorcannotbedelete": "Tutor can not be delete",
+    "errordeletingaccount": "Error deleting account",
+    "accountdelete":"Account delete"
+}
+
+
+
+
+

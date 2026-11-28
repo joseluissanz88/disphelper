@@ -1,0 +1,26 @@
+{
+    "appname": "Recordatorios",
+    "deletereminder": "Borrar recordatorio",
+    "reminder": "Recordatorio",
+    "addreminder": "Añadir Recordatorio",
+    "scanqr": "Escanear código QR",  
+    "reload": "Recargar",
+    "reminder": "Recordatorio",
+    "enclosurename": "Nombre del recinto",
+    "username": "Nombre del usuario",
+    "userlastname": "Apellidos del usuario",
+    "complete": "Completar",
+    "edit": "Editar",
+    "delete": "Borrar",
+    "enclosure":"Recinto",
+    "deviceuser":"Usuario dispositivo",
+    "add":"Añadir",
+    "close":"Cerrar",
+    "reminderadded":"Recordatorio añadido",
+    "reminderupdated":"Recordatorio actualizado",
+    "error":"Error",
+    "actived":"Activo",
+    "completed":"Completo",
+    "status":"Estado"
+    
+}

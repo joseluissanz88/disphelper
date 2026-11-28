@@ -1,0 +1,59 @@
+<?php
+
+
+
+use Doctrine\ORM\Mapping as ORM;
+
+/**
+ * Deviceusermobile
+ *
+ * @ORM\Table(name="deviceusermobile", uniqueConstraints={@ORM\UniqueConstraint(name="mobilename", columns={"mobilename", "user"})}, indexes={@ORM\Index(name="user", columns={"user"}), @ORM\Index(name="phonenumber", columns={"phonenumber"})})
+ * @ORM\Entity
+ */
+class Deviceusermobile
+{
+    /**
+     * @var int
+     *
+     * @ORM\Column(name="id", type="integer", nullable=false)
+     * @ORM\Id
+     * @ORM\GeneratedValue(strategy="IDENTITY")
+     */
+    private $id;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="mobilename", type="string", length=55, nullable=false)
+     */
+    private $mobilename;
+
+    /**
+     * @var int
+     *
+     * @ORM\Column(name="baterystatus", type="integer", nullable=false)
+     */
+    private $baterystatus;
+
+    /**
+     * @var \Deviceuser
+     *
+     * @ORM\ManyToOne(targetEntity="Deviceuser")
+     * @ORM\JoinColumns({
+     *   @ORM\JoinColumn(name="user", referencedColumnName="id")
+     * })
+     */
+    private $user;
+
+    /**
+     * @var \Userphones
+     *
+     * @ORM\ManyToOne(targetEntity="Userphones")
+     * @ORM\JoinColumns({
+     *   @ORM\JoinColumn(name="phonenumber", referencedColumnName="id")
+     * })
+     */
+    private $phonenumber;
+
+
+}

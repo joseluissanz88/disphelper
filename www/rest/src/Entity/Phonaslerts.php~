@@ -1,0 +1,56 @@
+<?php
+
+
+
+use Doctrine\ORM\Mapping as ORM;
+
+/**
+ * Phonaslerts
+ *
+ * @ORM\Table(name="phonaslerts", uniqueConstraints={@ORM\UniqueConstraint(name="creationdate", columns={"creationdate", "userphone"})}, indexes={@ORM\Index(name="userphone", columns={"userphone"})})
+ * @ORM\Entity
+ */
+class Phonaslerts
+{
+    /**
+     * @var int
+     *
+     * @ORM\Column(name="id", type="integer", nullable=false)
+     * @ORM\Id
+     * @ORM\GeneratedValue(strategy="IDENTITY")
+     */
+    private $id;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="message", type="string", length=255, nullable=false)
+     */
+    private $message;
+
+    /**
+     * @var \DateTime
+     *
+     * @ORM\Column(name="creationdate", type="datetime", nullable=false)
+     */
+    private $creationdate;
+
+    /**
+     * @var \DateTime|null
+     *
+     * @ORM\Column(name="responsedate", type="datetime", nullable=true)
+     */
+    private $responsedate;
+
+    /**
+     * @var \Deviceusermobile
+     *
+     * @ORM\ManyToOne(targetEntity="Deviceusermobile")
+     * @ORM\JoinColumns({
+     *   @ORM\JoinColumn(name="userphone", referencedColumnName="id")
+     * })
+     */
+    private $userphone;
+
+
+}

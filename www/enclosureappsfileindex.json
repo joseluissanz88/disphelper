@@ -1,0 +1,5 @@
+{
+"BaseReminders":{"appfile":"BaseReminders.js","appclass":"BaseReminders","version":1.0},
+"BaseMyAccount":{"appfile":"BaseMyAccount.js","appclass":"BaseMyAccount","version":1.0},
+"BaseEnclosureRouter":{"appfile":"BaseEnclosureRouter.js","appclass":"BaseEnclosureRouter","version":1.0}
+}

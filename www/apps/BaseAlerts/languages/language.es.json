@@ -1,0 +1,23 @@
+{
+    "appname": "Alertas",
+    "alertitle": "Activador de alerta",
+    "alertmessage": "Pulse el botón activar la alarma para activarla de forma voluntaria y desactivar para anularla",
+    "activate": "Activar",
+    "desactivate": "Desactivar",    
+    "voluntaryalert":"Alerta voluntaria",
+    "involuntaryalert":"Alerta involuntaria",
+    "cannotexecuteapplicationinweb":"No puedes ejecutar esta aplicación desde desde la web, tiene que ser desde la aplicación móvil",
+    "deviceusers":"Usuarios dispositivos",
+    "alerts":"Alertas",
+    "bluetoothconected":"Bluetooth conectado",
+    "addalert":"Añadir alerta",
+    "editalert":"Editar alerta",
+    "deletealert":"Borrar alerta",
+    "message":"Mensaje",
+    "creationdate":"Fecha de creación",
+    "save":"Salvar",
+    "cancel":"Cancelar",
+    "errorloadingdata": "Error al cargar los datos",
+    "yes":"Si",
+    "no":"No"
+ }

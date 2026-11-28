@@ -1,0 +1,73 @@
+<?php
+
+
+
+use Doctrine\ORM\Mapping as ORM;
+
+/**
+ * Deviceuser
+ *
+ * @ORM\Table(name="deviceuser", indexes={@ORM\Index(name="deviceuser_ibfk_2", columns={"tutor"})})
+ * @ORM\Entity
+ */
+class Deviceuser
+{
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="name", type="string", length=55, nullable=false)
+     */
+    private $name;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="lastname", type="string", length=55, nullable=false)
+     */
+    private $lastname;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="publichealtinfo", type="text", length=0, nullable=false)
+     */
+    private $publichealtinfo;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="image", type="text", length=0, nullable=false)
+     */
+    private $image;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="imageformat", type="string", length=50, nullable=false)
+     */
+    private $imageformat;
+
+    /**
+     * @var \Users
+     *
+     * @ORM\Id
+     * @ORM\GeneratedValue(strategy="NONE")
+     * @ORM\OneToOne(targetEntity="Users")
+     * @ORM\JoinColumns({
+     *   @ORM\JoinColumn(name="id", referencedColumnName="id")
+     * })
+     */
+    private $id;
+
+    /**
+     * @var \Tutor
+     *
+     * @ORM\ManyToOne(targetEntity="Tutor")
+     * @ORM\JoinColumns({
+     *   @ORM\JoinColumn(name="tutor", referencedColumnName="id")
+     * })
+     */
+    private $tutor;
+
+
+}

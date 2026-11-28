@@ -1,0 +1,32 @@
+<?php
+
+
+
+use Doctrine\ORM\Mapping as ORM;
+
+/**
+ * Reminderstatus
+ *
+ * @ORM\Table(name="reminderstatus", uniqueConstraints={@ORM\UniqueConstraint(name="state", columns={"state"})})
+ * @ORM\Entity
+ */
+class Reminderstatus
+{
+    /**
+     * @var int
+     *
+     * @ORM\Column(name="id", type="integer", nullable=false)
+     * @ORM\Id
+     * @ORM\GeneratedValue(strategy="IDENTITY")
+     */
+    private $id;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="state", type="string", length=55, nullable=false)
+     */
+    private $state;
+
+
+}

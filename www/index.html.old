@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+
+        <title>Disphelper</title>
+        <script src="WIntegrator/js/esmeralda/projects/WIntegrator/WIntegrator.js">
+        </script>
+
+
+
+
+
+    </head>
+
+    <body>
+
+
+        <section>
+            <header class="text-center text-primary pb-2">
+                <h1><strong>Disphelper</strong></h1>
+                <h3 id="header2"></h3>
+                
+            </header>
+            <article id="appmenu">
+
+
+                <div id="frmloginerror" class="text-center text-danger"></div>
+
+                <div class="d-flex justify-content-center">
+                    <form id="frmlogin">
+                        <div class="form-group">
+                            <label id="lblemail" for="txtemail"></label>
+                            <input type="email" class="form-control" id="txtemail"  placeholder="" maxlength="55" required>
+                         
+                        </div>
+                        <div class="form-group">
+                            <label id="lblpassword" for="txtpassword"></label>
+                            <input type="password" class="form-control" id="txtpassword" placeholder="" maxlength="12" pattern="(.){8,12}" required>
+                        </div>
+ 
+                        <button id="btnlogin" type="submit" class="btn btn-primary"></button>
+                    </form>
+
+                </div>
+
+            </article>
+            <article id="applayer">
+
+
+
+
+
+
+
+            </article>
+
+            <article id="errorlayer">
+
+
+
+            </article>
+
+
+        </section>
+
+
+        <script type="text/javascript" src="cordova.js"></script>
+    </body>
+
+</html>

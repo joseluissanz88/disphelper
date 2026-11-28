@@ -1,0 +1,62 @@
+<?php
+
+
+
+use Doctrine\ORM\Mapping as ORM;
+
+/**
+ * Phonereminder
+ *
+ * @ORM\Table(name="phonereminder", indexes={@ORM\Index(name="userphone", columns={"userphone"}), @ORM\Index(name="status", columns={"status"}), @ORM\Index(name="enclosure", columns={"enclosure"})})
+ * @ORM\Entity
+ */
+class Phonereminder
+{
+    /**
+     * @var int
+     *
+     * @ORM\Column(name="id", type="integer", nullable=false)
+     * @ORM\Id
+     * @ORM\GeneratedValue(strategy="IDENTITY")
+     */
+    private $id;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="reminder", type="string", length=500, nullable=false)
+     */
+    private $reminder;
+
+    /**
+     * @var \Enlosure
+     *
+     * @ORM\ManyToOne(targetEntity="Enlosure")
+     * @ORM\JoinColumns({
+     *   @ORM\JoinColumn(name="enclosure", referencedColumnName="id")
+     * })
+     */
+    private $enclosure;
+
+    /**
+     * @var \Deviceusermobile
+     *
+     * @ORM\ManyToOne(targetEntity="Deviceusermobile")
+     * @ORM\JoinColumns({
+     *   @ORM\JoinColumn(name="userphone", referencedColumnName="id")
+     * })
+     */
+    private $userphone;
+
+    /**
+     * @var \Reminderstatus
+     *
+     * @ORM\ManyToOne(targetEntity="Reminderstatus")
+     * @ORM\JoinColumns({
+     *   @ORM\JoinColumn(name="status", referencedColumnName="id")
+     * })
+     */
+    private $status;
+
+
+}

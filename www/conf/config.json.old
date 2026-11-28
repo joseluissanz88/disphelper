@@ -1,0 +1,14 @@
+{
+    "urlbase": ".",
+    "appsfolder": "apps",
+    "appsfileindex": "appsindex.json",
+    "deviceuserappsfileindex": "deviceuserappsfileindex.json",
+    "tutorappsfileindex": "tutorappsfileindex.json",
+    "enclosureappsfileindex": "enclosureappsfileindex.json",
+    "preloaderclass": "IntegratorPreloader",
+    "preloaderfile": "WIntegrator/js/esmeralda/projects/disphelper/IntegratorPreloader.js",
+    "storeuserconfigkey": "disphelper",
+    "mode": 0,
+    "resturl": "https://192.168.55.70/disphelper/web/www/rest"
+}
+

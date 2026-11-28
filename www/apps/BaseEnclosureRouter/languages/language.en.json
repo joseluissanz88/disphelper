@@ -1,0 +1,26 @@
+{
+    "appname": "Enclosure routers",
+    "enclosure": "Eclousure",
+    "router": "Router",
+    "addrouter": "Add Router",    
+    "editrouter": "Edit Router",    
+    "deleterouter": "Delete Router", 
+    "ssid": "SSID",
+    "wlanmac": "Mac from wifi network",    
+    "save": "Save",
+    "cancel": "Cancel",
+    "errorloadingdata": "Error loading datas",
+    "ssidnovalid": "SSID is no valid must have least 5 characteres asnd start with CHL-",
+    "macnovalid": "MAC is no valid",
+    "routeradded": "Router added",   
+    "routerupdated": "Router updated",   
+    "erroraddrouter": "Error adding router",    
+    "errorupdaterouter": "Error updatinf router",
+    "routerdeleted": "Router borrado",
+    "errordeleterouter": "Error al borrar el router"
+}
+
+
+
+
+

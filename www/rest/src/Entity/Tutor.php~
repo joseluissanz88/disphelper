@@ -1,0 +1,42 @@
+<?php
+
+
+
+use Doctrine\ORM\Mapping as ORM;
+
+/**
+ * Tutor
+ *
+ * @ORM\Table(name="tutor")
+ * @ORM\Entity
+ */
+class Tutor
+{
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="name", type="string", length=55, nullable=false)
+     */
+    private $name;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="lastname", type="string", length=55, nullable=false)
+     */
+    private $lastname;
+
+    /**
+     * @var \Users
+     *
+     * @ORM\Id
+     * @ORM\GeneratedValue(strategy="NONE")
+     * @ORM\OneToOne(targetEntity="Users")
+     * @ORM\JoinColumns({
+     *   @ORM\JoinColumn(name="id", referencedColumnName="id")
+     * })
+     */
+    private $id;
+
+
+}

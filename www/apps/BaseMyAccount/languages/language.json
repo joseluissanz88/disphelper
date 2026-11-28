@@ -1,0 +1,33 @@
+{
+    "appname": "Mi Cuenta",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "name": "Nombre",
+    "lastname": "Apellidos",
+    "publichealtinfo": "Información pública médica",
+    "image": "Imagen",
+    "phone": "Teléfono",
+    "address": "Dirección",
+    "country": "País",
+    "city": "Ciudad",
+    "state": "Provincia",
+    "postcode": "Código postal",
+    "enclosuretype": "Tipo de recinto",
+    "edit": "Editar",
+    "close": "Cerrar",
+    "errorloadingdata": "Error al cargar los datos",
+    "descriptionphone": "Descripción del teléfono",
+    "passwordnovalid": "Contraseña no válida",
+    "namenovalid": "Nombre no válido",
+    "lastnamenovalid": "Apellido no válido",
+    "phonenovalid": "Telefono no válido",
+    "descriptionphonenovalid": "Descripción de teléfono no válida",
+    "addressnovalid": "Dirección no válida",
+    "citynovalid": "Ciudad no válida",
+    "statenovalid": "Provincia no válida",
+    "postalcodenovalid": "Cádigo postal no válido",
+    "accoutdataupdate":"Datos de cuenta actualizado",
+    "errorupdatingacountdata":"Error al actualizar los datos de la cuenta"
+    
+    
+}

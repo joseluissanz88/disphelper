@@ -1,0 +1,123 @@
+<div id="users">
+
+
+    <form id="frmuser">
+        <div class="form-group" id="lyruser">
+            <label for="slcuser">[1]</label>
+            <select class="form-control" id="slcuser">
+            </select>
+        </div>
+
+        <div class="form-group">
+
+            <button id="btnaddaccount" type="button" class="btn btn-light">[2]</button>
+            <button id="btneditaccount" type="button" class="btn btn-light">[3]</button>
+            <button id="btndeleteaccount" type="button" class="btn btn-light">[4]</button>
+
+        </div>
+
+        <div id="lyraccount" class="d-none">
+
+
+            <div class="form-group">
+                <label for="txtemail">[5]</label>
+                <input type="email" class="form-control" id="txtemail" aria-describedby="txtemail" placeholder="[5]" maxlength="35">
+            </div>
+
+            <div class="form-group">
+                <label for="txtpassword">[6]</label>
+                <input type="password" class="form-control" id="txtpassword" aria-describedby="txtpassword" placeholder="[6]" maxlength="12">
+            </div>
+
+            <div class="form-group" id="lyrrole">
+                <label for="slcrole">[7]</label>
+                <select class="form-control" id="slcrole">
+                </select>
+            </div>
+
+
+            <div class="form-group">
+                <label for="txtname">[8]</label>
+                <input type="text" class="form-control" id="txtname" aria-describedby="txtname" placeholder="[8]" maxlength="55">
+            </div>
+
+            <div class="form-group" id="lyrlastname">
+                <label for="txtlastname">[9]</label>
+                <input type="text" class="form-control" id="txtlastname" aria-describedby="txtlastname" placeholder="[9]" maxlength="55">
+            </div>
+
+            <div  id="lyrpublichealtinfoimage">
+                <div class="form-group">
+                    <label for="txtpublichealtinfo">[10]</label>
+                    <textarea class="form-control" id="txtpublichealtinfo" aria-describedby="txtpublichealtinfo" placeholder="[10]" cols="20" rows="5" maxlength="500"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="txtimage">[11]</label>
+                    <input type="file" class="form-control" id="txtimage" aria-describedby="txtimage" placeholder="[11]" accept=".jpg,.jpeg">
+                    <canvas id="cnvusuario" class="d-none"></canvas>
+                    <img src="" id="imgusuario" alt="" class="img-fluid">
+                </div>
+            </div>
+            <div class="form-group" id="lyrtutor">
+                <label for="slctutor">[12]</label>
+                <select class="form-control" id="slctutor">
+                </select>
+            </div>
+
+
+            <div class="form-group" id="lyraddressphones">
+                <div class="form-group">
+                    <label for="txtphone">[13]</label>
+                    <input type="number" class="form-control" id="txtphone" aria-describedby="txtphone" placeholder="[13]"  maxlength="15">
+                </div>
+
+                <div class="form-group">
+                    <label for="txtdescriptionphone">[14]</label>
+                    <input type="text" class="form-control" id="txtdescriptionphone" aria-describedby="txtdescriptionphone" placeholder="[14]" maxlength="128">
+                </div>
+                <div  id="lyraddress">
+                    <div class="form-group">
+                        <label for="txtaddress">[15]</label>
+                        <input type="text" class="form-control" id="txtaddress" aria-describedby="txtaddress" placeholder="[15]" maxlength="128">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="txtcountry">[16]</label>
+                        <input type="text" class="form-control" id="txtcountry" aria-describedby="txtcountry" placeholder="[16]" maxlength="55">
+                    </div>
+                    <div class="form-group">
+                        <label for="txtcity">[17]</label>
+                        <input type="text" class="form-control" id="txtcity" aria-describedby="txtcity" placeholder="[17]" maxlength="55">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="txtstate">[18]</label>
+                        <input type="text" class="form-control" id="txtstate" aria-describedby="txtstate" placeholder="[18]" maxlength="55">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="txtpostalcode">[19]</label>
+                        <input type="text" class="form-control" id="txtpostalcode" aria-describedby="txtpostalcode" placeholder="[19]" maxlength="55">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group" id="lyrenclouretype">
+                <label for="slceclosuretype">[20]</label>
+                <select class="form-control" id="slcenclosuretype">
+                </select>
+            </div>
+
+            <div class="form-group">
+                <button id="btnsave" type="button" class="btn btn-info">[21]</button>
+                <button id="btncancel" type="button" class="btn btn-light">[22]</button>                
+            </div>
+
+
+
+        </div>
+    </form>
+
+
+</div>
+

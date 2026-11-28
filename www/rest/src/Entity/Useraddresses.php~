@@ -1,0 +1,84 @@
+<?php
+
+
+
+use Doctrine\ORM\Mapping as ORM;
+
+/**
+ * Useraddresses
+ *
+ * @ORM\Table(name="useraddresses", indexes={@ORM\Index(name="user", columns={"user"})})
+ * @ORM\Entity
+ */
+class Useraddresses
+{
+    /**
+     * @var int
+     *
+     * @ORM\Column(name="id", type="integer", nullable=false)
+     * @ORM\Id
+     * @ORM\GeneratedValue(strategy="IDENTITY")
+     */
+    private $id;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="address", type="string", length=128, nullable=false)
+     */
+    private $address;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="country", type="string", length=55, nullable=false)
+     */
+    private $country;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="city", type="string", length=55, nullable=false)
+     */
+    private $city;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="state", type="string", length=55, nullable=false)
+     */
+    private $state;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="postalcode", type="string", length=55, nullable=false)
+     */
+    private $postalcode;
+
+    /**
+     * @var float|null
+     *
+     * @ORM\Column(name="lat", type="float", precision=10, scale=0, nullable=true)
+     */
+    private $lat;
+
+    /**
+     * @var float|null
+     *
+     * @ORM\Column(name="lng", type="float", precision=10, scale=0, nullable=true)
+     */
+    private $lng;
+
+    /**
+     * @var \Users
+     *
+     * @ORM\ManyToOne(targetEntity="Users")
+     * @ORM\JoinColumns({
+     *   @ORM\JoinColumn(name="user", referencedColumnName="id")
+     * })
+     */
+    private $user;
+
+
+}

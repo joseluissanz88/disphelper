@@ -1,0 +1,22 @@
+{
+    "appname": "Routers de los recintos",
+    "enclosure": "Recinto",
+    "router": "Router",
+    "addrouter": "Añadir Router",    
+    "editrouter": "Editar Router",    
+    "deleterouter": "Borrar Router", 
+    "ssid": "SSID",
+    "wlanmac": "Mac de la red wifi",    
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "errorloadingdata": "Error al cargar los datos",
+    "ssidnovalid": "SSID no válido debe tener 5 caracteres y empezar con CHL-",
+    "macnovalid": "MAC no válida",
+    "routeradded": "Router añadido",   
+    "routerupdated": "Router actualizado",   
+    "erroraddrouter": "Error al añadir el router",    
+    "errorupdaterouter": "Error al actualizar el router", 
+    "routerdeleted": "Router borrado",
+    "errordeleterouter": "Error al borrar el router"
+}
+

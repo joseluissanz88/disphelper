@@ -1,0 +1,23 @@
+{
+    "appname": "Alerts",
+    "alertitle": "Activador de alerta",
+    "alertmessage": "Press the button to activate the alarm voluntarily and deactivate to cancel it",
+    "activate": "Activate",
+    "desactivate": "Desactivate",
+    "voluntaryalert": "voluntary Alert",
+    "involuntaryalert": "Involuntary Alert",
+    "cannotexecuteapplicationinweb": "You can not run app in web brownser you only can run app in mobile ",
+    "deviceusers": "Device User",
+    "alerts": "Alertas",
+    "bluetoothconected": "Bluetooth conected",
+    "addalert": "Add alert",
+    "editalert": "Edit alert",
+    "deletealert": "Delete alert",
+    "message": "Message",
+    "creationdate": "Creation date",
+    "save": "Save",
+    "cancel": "Cancel",
+    "errorloadingdata": "Error loading datas",
+    "yes":"Yes",
+    "no":"No"
+}

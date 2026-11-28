@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Instalacion de disphelper</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../WIntegrator/vendor/bootstrap/css/bootstrap.min.css">
+        <script type="text/javascript" src="Install.js">
+        </script>
+    </head>
+    <body>
+
+        <header  class="pb-4">
+
+            <h1 class="text-center">Instalacion de Disphelper</h1>
+
+        </header>
+
+        <section class="mx-auto w-25">
+            <article id="lyrdbconnection">
+                <header>
+                    <h2 class="font-weight-bold" style="font-size: 1em;">Paso 1: Conexión a la base de datos</h2>
+
+                </header>
+                <div class="pt-2 text-justify">
+                    Especifique los datos de conexion de la base de datos en la cual se crearán las tablas que necesita el programa y pulse "comprobar conexión" para poder continuar con la instalación 
+                </div>
+                <div class="pt-2">
+                    <label id="messagestep1"></label>
+                    <form id="dbconnection">
+                        <div class="form-group">
+                            <label for="dbserveraddress">Dirección servidor</label>
+                            <input id="dbserveraddress" type="text" class="form-control" maxlength="55" placeholder="Dirección del servidor" value="localhost" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dbserverport">Puerto servidor</label>
+                            <input id="dbserverport" type="number" class="form-control"  maxlength="20" placeholder="Puerto del servidor" value="3306" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dbserverusername">Nombre de usuario</label>
+                            <input id="dbserverusername" type="text" class="form-control" maxlength="55" placeholder="Nombre de usuario" value="" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dbserverpassword">Contraseña</label>
+                            <input id="dbserverpassword" type="password" class="form-control" maxlength="55" placeholder="Contraseña" value="" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dbtablename">Nombre de la tabla</label>
+                            <input id="dbtablename" type="text" class="form-control" maxlength="55" placeholder="Nombre de la tabla" value="" required>
+                        </div>
+
+                        <div class="form-group">
+                            <button id="checkconnection" type="button" class="btn btn-success">Comprobar conexión</button>
+                        </div>
+
+                        <button id="gotostep2" type="submit" class="btn btn-light" disabled>Continuar</button>
+                    </form>   
+
+                </div>
+
+            </article>
+
+
+            <article id="lyrconfigurationdata" class="d-none">
+                <header>
+                    <h2 class="font-weight-bold" style="font-size: 1em;">Paso 2: Datos de configuración</h2>
+                </header>
+                <div class="pt-2 text-justify">
+                    Complete los datos de configuración que se le solicita. Entre ellos se encuentra los datos de la cuenta de administrador del sistema y del servidor SMTP para el  envío de mensajes por parte de la aplicación
+                </div>
+                <div class="pt-2">
+                    <label id="messagestep2"></label>
+                    <form id="configurationdata">
+                        <div class="form-group">
+                            <label for="url">URL de la página</label>
+                            <input id="url" type="url" class="form-control" maxlength="255" placeholder="URL de la pagina" value="" required>
+                        </div>
+
+                        <fieldset>
+                            <legend>Configuración del servidor de correo</legend>
+
+                            <div class="form-group">
+                                <label for="smtpserveraddress">Dirección del servidor SMTP</label>
+                                <input id="smtpserveraddress" type="text" class="form-control" maxlength="55" placeholder="Dirección del servidor SMTP" value="" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="smtpserverport">Puerto del servidor SMTP</label>
+                                <input id="smtpserverport" type="number" class="form-control"  maxlength="20" placeholder="Puerto del servidor SMTP" value="465" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="smtpserverfromaddress">Dirección de envio del servidor SMTP</label>
+                                <input id="smtpserverfromaddress" type="email" class="form-control" maxlength="55" placeholder="Nombre de usuario del servidor SMTP" value="" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="smtpserverusername">Nombre de usuario del servidor SMTP</label>
+                                <input id="smtpserverusername" type="text" class="form-control" maxlength="55" placeholder="Nombre de usuario del servidor SMTP" value="" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="smtpserverpassword">Contraseña del servidor SMTP</label>
+                                <input id="smtpserverpassword" type="password" class="form-control" maxlength="55" placeholder="Contraseña del servidor SMTP" value="" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="smtpsecurity">Seguridad</label>
+                                <select id="smtpsecurity" class="form-control">
+                                    <option value="0">Sin seguridad</option>
+                                    <option value="1" selected="selected">SSL</option>
+                                    <option value="2">STARTTLS</option>
+                                </select>
+                            </div>
+
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Cuenta de administrador</legend>
+
+                            <div class="form-group">
+                                <label for="accountname">Nombre</label>
+                                <input id="accountname" type="text" class="form-control" maxlength="55" placeholder="Nombre" value="" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="accountlastname">Apellidos</label>
+                                <input id="accountlastname" type="text" class="form-control" maxlength="55" placeholder="Apellidos" value="" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="accountaddress">Dirección de correo</label>
+                                <input id="accountaddress" type="email" class="form-control" maxlength="55" placeholder="Dirección de correo" value="" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="accountpassword">Contraseña</label>
+                                <input id="accountpassword" type="password" class="form-control" maxlength="55" placeholder="Contraseña" value="" required>
+                            </div>                            
+
+                        </fieldset>
+
+
+                        <button id="gotostep1" type="button" class="btn btn-primary">Anterior</button>
+                        <button id="gotofinish" type="submit" class="btn btn-primary">Finalizar</button>
+                    </form>   
+
+                </div>
+
+            </article>
+            <article id="lyrfinish" class="d-none">
+                <header>
+                    <h2 class="font-weight-bold" style="font-size: 1em;">Instalación finalizada</h2>
+                </header>
+                <div class="pt-2 text-justify">
+                    La instalación ha terminado correctamente.
+
+                    <br>
+                    <br>
+                    <p id="messagefinish" class="d-none">
+
+                    </p>
+                    <p>
+                        Ahora puede pulsar sobre "Ir a la aplicación" para iniciarla                
+                    </p>
+                    <form>
+                        <button id="gotoapplication" type="button" class="btn btn-primary">Ir a la aplicación</button>
+                    </form>
+                </div>
+            </article>
+        </section>
+
+
+
+
+
+        <script src="../WIntegrator/vendor/jquery/jquery-3.4.0.min.js"></script>
+        <script src="../WIntegrator/vendor/popper/popper.min.js"></script>
+        <script src="../WIntegrator/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>

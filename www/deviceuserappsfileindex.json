@@ -1,0 +1,5 @@
+{
+"BaseReminders":{"appfile":"BaseReminders.js","appclass":"BaseReminders","version":1.0},
+"BaseAlerts":{"appfile":"BaseAlerts.js","appclass":"BaseAlerts","version":1.0},
+"BaseMyAccount":{"appfile":"BaseMyAccount.js","appclass":"BaseMyAccount","version":1.0}
+}
